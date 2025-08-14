@@ -1,8 +1,8 @@
 import { configureStore } from "@reduxjs/toolkit";
-import calculatorReducer from "./calculatorSlice";
+import productsReducer from "./productsSlice";
 
 export const store = configureStore({
   reducer: {
-    calculator: calculatorReducer, 
+    products: productsReducer, 
   },
 });
